@@ -1,0 +1,66 @@
+body { 
+    background-image: url('bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Kanit', sans-serif; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    margin: 0; 
+}
+
+.container { 
+    background: rgba(255, 255, 255, 0.85); 
+    backdrop-filter: blur(12px);
+    padding: 30px; 
+    border-radius: 30px; 
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2); 
+    width: 380px; 
+    text-align: center;
+}
+
+h1 { color: #1b5e20; margin-bottom: 20px; }
+
+#main-btn, #main-btn-start { 
+    background: linear-gradient(135deg, #43a047 0%, #1b5e20 100%);
+    color: white; border: none; padding: 12px 25px; 
+    border-radius: 50px; font-size: 1rem; cursor: pointer; 
+    width: 100%; transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(27, 94, 32, 0.3);
+}
+
+.login-input {
+    width: 100%; padding: 12px; margin-bottom: 10px;
+    border-radius: 12px; border: 1px solid #ddd; box-sizing: border-box;
+}
+
+.selector-group { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 15px; }
+
+.sub-btn, .time-btn { 
+    background: white; border: 2px solid #e8f5e9; padding: 10px; 
+    border-radius: 12px; cursor: pointer; transition: 0.3s;
+}
+
+.sub-btn.selected, .time-btn.selected { background: #2e7d32; color: white; border-color: #2e7d32; }
+
+.timer-display { font-size: 4rem; font-weight: bold; color: #1b5e20; margin: 15px 0; }
+
+.clock-display { background: #f1f8e9; padding: 15px; border-radius: 20px; margin-bottom: 15px; }
+
+.schedule-list { list-style: none; padding: 0; margin-top: 15px; text-align: left; }
+.schedule-list li { background: white; padding: 8px 15px; border-radius: 10px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: center; }
+
+.lang-selector {
+    position: fixed; bottom: 20px; right: 20px;
+    background: rgba(255, 255, 255, 0.9); padding: 10px;
+    border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: flex; gap: 8px; z-index: 9999;
+}
+
+.lang-btn {
+    border: none; background: none; cursor: pointer;
+    font-size: 1.2rem; padding: 5px; border-radius: 8px; transition: 0.3s;
+}
+.lang-btn:hover { background: #e8f5e9; transform: scale(1.1); }
